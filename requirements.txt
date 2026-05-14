@@ -1,4 +1,5 @@
 streamlit
 streamlit_gps_location
 pandas
-fpdf2
+reportlab
+Pillow
